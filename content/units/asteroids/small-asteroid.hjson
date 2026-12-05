@@ -1,5 +1,8 @@
 type: missile
 name: Small Asteroid
+description: A small lump of space rock. Crashes into the ground and damages structures.
+alwaysUnlocked: true
+hidden: false
 physics: false
 template: MissileUnitType
 flying: true
