@@ -5,12 +5,12 @@ noiseColor: 6f687e
 drawNoise: true
 particleRegion: particle
 useWindVector: false
-sizeMax: 120
-sizeMin: 20
-minAlpha: 0.5
-maxAlpha: 1
+sizeMax: 10
+sizeMin: 3
+minAlpha: 0.2
+maxAlpha: 0.5
 density: 600
-baseSpeed: 30
+baseSpeed: 2
 opacityMultiplier: 0.35
 force: 0
 sound: wind
