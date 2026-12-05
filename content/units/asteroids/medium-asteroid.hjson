@@ -34,6 +34,7 @@ weapons: [
       type: basicBulletType
       lifetime: 1
       fragBullets: 1
+      fragOnAbsorb: false
       fragBullet:{
       type: ExplosionBulletType
       splashDamage: 360
