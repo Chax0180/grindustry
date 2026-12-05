@@ -36,8 +36,8 @@ weapons: [
       fragBullets: 1
       fragBullet:{
       type: ExplosionBulletType
-      splashDamage: 30
-      splashDamageRadius: 30
+      splashDamage: 360
+      splashDamageRadius: 60
     }
   }
 }
