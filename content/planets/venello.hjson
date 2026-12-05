@@ -3,7 +3,6 @@ description: Serpulo's only moon. Rich with metal resources; the perfect site fo
 alwaysUnlocked: true
 accessible: true
 visible: true
-research: interplanetary-accelerator
 
 mesh: [
  {
