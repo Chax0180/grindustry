@@ -9,7 +9,7 @@ sizeMax: 10
 sizeMin: 3
 minAlpha: 0.2
 maxAlpha: 0.5
-density: 20
+density: 3600
 baseSpeed: 2
 opacityMultiplier: 0.6
 force: 0
