@@ -29,7 +29,7 @@ allowWaves: true
 
 iconColor: 8c7fa9
 hasAtmosphere: true
-atmosphereColor: f4f4f440
+atmosphereColor: ab99d3
 updateLighting: true
 
 atmosphereRadIn: 0
@@ -44,7 +44,7 @@ orbitRadius: 6
 radius: 0.3
 clipRadius: 2
 minZoom: 1.86
-maxZoom: 3
+maxZoom: 6
 
 prebuildBase: false
 defaultCore: core-nucleus
