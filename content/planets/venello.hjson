@@ -1,4 +1,5 @@
 name: Venello
+description: Serpulo's only moon. Rich with metal resources; the perfect site for development of advanced technology.
 alwaysUnlocked: true
 accessible: true
 visible: true
@@ -34,7 +35,7 @@ atmosphereColor: ab99d3
 updateLighting: true
 
 atmosphereRadIn: 0
-atmosphereRadOut: 0.4
+atmosphereRadOut: 0.2
 startSector: 0
 sectorSize: 1
 sectorSeed: 14513
