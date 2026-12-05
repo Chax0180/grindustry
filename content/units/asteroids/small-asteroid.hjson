@@ -5,6 +5,7 @@ template: MissileUnitType
 flying: true
 speed: 2
 missileAccelTime: 0
+engineSize: -1
 useUnitCap: false
 lifetime: 120
 rotateSpeed: 0
