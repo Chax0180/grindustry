@@ -5,10 +5,10 @@ research: interplanetary-accelerator
 
 mesh: [
  {
-    //fungal water
+    //stone
     type: NoiseMesh
     planet: venello
-    divisions: 5
+    divisions: 2
     seed: 7
     radius: 0.2245
     color1: 78718a
