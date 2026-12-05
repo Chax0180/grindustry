@@ -33,7 +33,8 @@ weapons: [
     bullet: {
       type: basicBulletType
       lifetime: 1
-      fragBullets:{
+      fragBullets: 1
+      fragBullet:{
       type: ExplosionBulletType
       splashDamage: 30
       splashDamageRadius: 30
