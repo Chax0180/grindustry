@@ -9,6 +9,9 @@ engineSize: -1
 useUnitCap: false
 lifetime: 120
 rotateSpeed: 0
+omniMovement: false
+bounded: false
+
 hitSize: 2
 trailLength: 0
 health: 30
@@ -31,3 +34,5 @@ weapons: [
     }
   } 
 ]
+loopsound: none
+moveSound: none
