@@ -5,6 +5,7 @@ alwaysUnlocked: true
 hidden: false
 template: MissileUnitType
 flying: true
+physics: false
 speed: 1.5
 missileAccelTime: 0
 engineSize: -1
