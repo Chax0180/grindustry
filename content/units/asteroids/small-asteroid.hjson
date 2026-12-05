@@ -1,0 +1,36 @@
+type: missile
+name: Small Asteroid
+physics: false
+template: MissileUnitType
+flying: true
+speed: 4
+missileAccelTime: 0
+useUnitCap: false
+lifetime: 60
+rotateSpeed: 0
+hitSize: 2
+trailLength: 0
+autoFindTarget: false
+homingDelay: 3600
+circleTarget: false
+faceTarget: true
+health: 120
+drawCell: false
+outlines: true
+outlineColor: 44413c
+range: 4  
+weapons: [
+  {
+    reload: 1
+    shake: 0
+    shootOnDeath: true
+    mirror: true
+    shootCone: 360
+    shake: 3
+    bullet: {
+      type: ExplosionBulletType
+      splashDamage: 120
+      splashDamageRadius: 30
+    }
+  } 
+]
