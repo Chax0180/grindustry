@@ -18,8 +18,7 @@ hitSize: 2
 trailLength: 0
 health: 30
 drawCell: false
-outlines: true
-outlineColor: 44413c
+outlines: false
 range: 4  
 weapons: [
   {
