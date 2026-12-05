@@ -38,6 +38,7 @@ weapons: [
       splashDamageRadius: 30
     }
   }
+}
 ]
 loopsound: none
 moveSound: none
