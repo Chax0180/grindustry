@@ -1,0 +1,5 @@
+name: Galena
+description: "Lead rich, stony, semi-crystalline rock. Requires further processing to be used."
+hardness: 1
+color: 4f416b
+research: lead
