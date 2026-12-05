@@ -9,9 +9,9 @@ sizeMax: 10
 sizeMin: 3
 minAlpha: 0.2
 maxAlpha: 0.5
-density: 600
+density: 20
 baseSpeed: 2
-opacityMultiplier: 0.35
+opacityMultiplier: 0.6
 force: 0
 sound: wind
 soundVol: 0
