@@ -1,0 +1,49 @@
+alwaysUnlocked: false
+accessible: true
+visible: true
+mesh: [
+ {
+    //fungal water
+    type: NoiseMesh
+    planet: venello
+    divisions: 5
+    seed: 7
+    radius: 0.2245
+    color1: 78718a
+    color2: 5a526b
+    octaves: 2
+    persistence: 1.1
+  }
+]
+
+allowCampaignRules: true
+allowLaunchLoadout: false
+allowLaunchSchematics: false
+allowLaunchToNumbered: false
+allowLegacyLaunchPads: false
+allowSectorInvasion: false
+allowSelfSectorLaunch: true
+allowWaves: true
+
+iconColor: 8c7fa9
+hasAtmosphere: true
+atmosphereColor: f4f4f440
+updateLighting: true
+
+atmosphereRadIn: 0
+atmosphereRadOut: 0.4
+startSector: 0
+sectorSize: 1
+sectorSeed: 14513
+parent: serpulo
+solarSystem: sun
+drawOrbit: true
+orbitRadius: 8
+radius: 0.3
+clipRadius: 2
+minZoom: 1.86
+maxZoom: 3
+
+prebuildBase: false
+defaultCore: core-nucleus
+launchCandidates: []
