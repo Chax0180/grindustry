@@ -3,7 +3,7 @@ name: Small Asteroid
 description: A small lump of space rock. Crashes into the ground and damages structures.
 alwaysUnlocked: true
 hidden: false
-physics: false
+collidesTeam: true
 template: MissileUnitType
 flying: true
 speed: 2
