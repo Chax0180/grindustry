@@ -2,7 +2,6 @@ alwaysUnlocked: true
 accessible: true
 visible: true
 research: interplanetary-accelerator
-sectors: 12
 
 mesh: [
  {
