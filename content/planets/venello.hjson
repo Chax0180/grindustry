@@ -12,7 +12,7 @@ mesh: [
     planet: venello
     divisions: 2
     seed: 7
-    radius: 0.2245
+    radius: 0.3
     color1: 78718a
     color2: 5a526b
     octaves: 2
