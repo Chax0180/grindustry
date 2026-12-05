@@ -1,7 +1,7 @@
 type: ParticleWeather
 name: Meteor Storm
-color: 8c7fa9
-noiseColor: 6f687e
+color: 8c8c8c
+noiseColor: 52525c
 drawNoise: true
 particleRegion: particle
 useWindVector: false
