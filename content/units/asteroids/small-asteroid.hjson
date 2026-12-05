@@ -29,12 +29,15 @@ weapons: [
     mirror: true
     shootCone: 360
     shake: 3
-    bullet: {
+    bullet:{
+      type: basicBulletType
+      lifetime: 1
+      fragBullets:{
       type: ExplosionBulletType
       splashDamage: 30
       splashDamageRadius: 30
     }
-  } 
+  }
 ]
 loopsound: none
 moveSound: none
