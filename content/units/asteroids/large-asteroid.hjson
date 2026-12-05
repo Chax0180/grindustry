@@ -16,7 +16,7 @@ rotateSpeed: 0
 omniMovement: false
 bounded: false
 
-hitSize: 10
+hitSize: 24
 trailLength: 0
 health: 900
 drawCell: false
