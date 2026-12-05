@@ -1,0 +1,10 @@
+type: Floor
+name: Galena
+itemDrop: galena
+playerUnmineable: true
+attributes: {
+galena: 0.6
+}
+variants: 4
+
+description: Floors for areas rich with lead.
