@@ -3,18 +3,14 @@ name: Small Asteroid
 physics: false
 template: MissileUnitType
 flying: true
-speed: 4
+speed: 2
 missileAccelTime: 0
 useUnitCap: false
-lifetime: 60
+lifetime: 120
 rotateSpeed: 0
 hitSize: 2
 trailLength: 0
-autoFindTarget: false
-homingDelay: 3600
-circleTarget: false
-faceTarget: true
-health: 120
+health: 30
 drawCell: false
 outlines: true
 outlineColor: 44413c
@@ -29,7 +25,7 @@ weapons: [
     shake: 3
     bullet: {
       type: ExplosionBulletType
-      splashDamage: 120
+      splashDamage: 30
       splashDamageRadius: 30
     }
   } 
