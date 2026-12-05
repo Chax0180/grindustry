@@ -13,7 +13,7 @@ mesh: [
     seed: 7
     radius: 0.3
     color1: 78718a
-    color2: 5a526b
+    color2: 8785c9
     octaves: 2
     persistence: 1.1
   }
