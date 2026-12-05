@@ -6,6 +6,7 @@ hidden: false
 template: MissileUnitType
 flying: true
 speed: 1
+physics: false
 missileAccelTime: 0
 engineSize: -1
 useUnitCap: false
