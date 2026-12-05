@@ -1,6 +1,8 @@
 alwaysUnlocked: false
 accessible: true
 visible: true
+research: interplanetary-accelerator
+
 mesh: [
  {
     //fungal water
@@ -38,7 +40,7 @@ sectorSeed: 14513
 parent: serpulo
 solarSystem: sun
 drawOrbit: true
-orbitRadius: 8
+orbitRadius: 6
 radius: 0.3
 clipRadius: 2
 minZoom: 1.86
