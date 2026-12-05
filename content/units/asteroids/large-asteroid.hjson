@@ -1,0 +1,39 @@
+type: missile
+name: Large Asteroid
+description: A large lump of space rock. Crashes into the ground and damages structures.
+alwaysUnlocked: true
+hidden: false
+template: MissileUnitType
+flying: true
+speed: 1
+missileAccelTime: 0
+engineSize: -1
+useUnitCap: false
+lifetime: 480
+rotateSpeed: 0
+omniMovement: false
+bounded: false
+
+hitSize: 2
+trailLength: 0
+health: 900
+drawCell: false
+outlines: false
+range: 4  
+weapons: [
+  {
+    reload: 1
+    shake: 0
+    shootOnDeath: true
+    mirror: true
+    shootCone: 360
+    shake: 3
+    bullet: {
+      type: ExplosionBulletType
+      splashDamage: 900
+      splashDamageRadius: 60
+    }
+  } 
+]
+loopsound: none
+moveSound: none
