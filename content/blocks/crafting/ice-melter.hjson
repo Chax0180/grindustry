@@ -39,10 +39,12 @@ drawer: {
       type: DrawDefault
     }
     {
-      type: DrawHeatRegion
+      type: DrawGlowRegion
+      color: ff3838cc
     }
   ]
 }
 ambientSound: loopHum
 ambientSoundVolume: 0.08
 category: crafting
+craftEffect: none
