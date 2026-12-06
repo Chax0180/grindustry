@@ -1,0 +1,28 @@
+type: CoreBlock
+name: Core: Ion
+description: Core of the base. Heavily armored. Stores a small amount of items. Once destroyed, the sector is lost.
+details: A variant of the third and final iteration. Shielded against radiation. Capable of travelling through and existing outside of electromagnetic fields on its own.
+requirements: [
+copper/8000
+lead/12000
+thorium/4000
+silicon/5000
+surge-alloy/3000
+]
+armor: 12
+isFirstTier: true
+size: 5
+squareSprite: false
+research: core-nucleus
+unitType: delta
+health: 12000
+itemCapacity: 16000
+unitCapModifier: 8
+category: effect
+
+research: {
+  planet: venello
+  root: true
+  name: Venello
+  requiresUnlock: true
+}
