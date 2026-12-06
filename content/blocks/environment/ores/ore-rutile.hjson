@@ -1,3 +1,4 @@
 type: OreBlock
 name: Rutile
 itemDrop: item-rutile
+variants: 4
