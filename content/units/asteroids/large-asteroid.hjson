@@ -38,7 +38,7 @@ weapons: [
       fragBullet:{
       type: ExplosionBulletType
       splashDamage: 900
-      splashDamageRadius: 32
+      splashDamageRadius: 48
     }
   }
 }
