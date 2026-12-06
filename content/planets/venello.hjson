@@ -36,9 +36,8 @@ updateLighting: true
 atmosphereRadIn: 0
 atmosphereRadOut: 0.2
 startSector: 0
-sectorSize: 1
+sectorSize: 12
 sectorSeed: 14513
-sectors: 12
 parent: serpulo
 solarSystem: sun
 drawOrbit: true
