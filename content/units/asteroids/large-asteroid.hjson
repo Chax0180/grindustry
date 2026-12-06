@@ -46,3 +46,11 @@ weapons: [
 deathSound: rockBreak
 loopsound: none
 moveSound: none
+abilities:[
+{
+type: SpawnDeathAbility
+amount: 3
+unit: medium-asteroid
+faceOutwards: false
+}
+]
