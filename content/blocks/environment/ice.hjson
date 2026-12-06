@@ -1,0 +1,5 @@
+itemDrop: item-ice
+playerUnmineable: true
+attributes: {
+item-ice: 1
+}
