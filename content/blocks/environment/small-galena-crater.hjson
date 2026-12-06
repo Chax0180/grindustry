@@ -5,7 +5,7 @@ playerUnmineable: true
 attributes: {
 item-galena: 0.6
 }
-variants: 2
+variants: 3
 
 description: Floors for areas rich with lead.
 drawEdgeIn: false
