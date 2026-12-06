@@ -42,6 +42,6 @@ weapons: [
   }
 }
 ]
-deathSound: rockBreak
+deathSound: explosionArtillery
 loopsound: none
 moveSound: none
