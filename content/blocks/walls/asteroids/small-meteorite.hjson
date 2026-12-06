@@ -1,0 +1,10 @@
+type: Wall
+name: Small Meteorite
+description: A small lump of rock. Can be mined for resources.
+size: 1
+health: 30
+requirements: [
+copper/2
+]
+research: venello
+category: defense
