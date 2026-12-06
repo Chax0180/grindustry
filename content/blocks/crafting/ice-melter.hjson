@@ -1,0 +1,49 @@
+type: genericCrafter
+name: Ice Melter
+description: Melts down ice into usable water.
+size: 2
+health: 260
+itemCapacity: 10
+
+outputLiquid: water/0.2
+consumes: {
+  items: [
+  item-ice/1
+  ]
+power: 1
+}
+craftEffect: smeltsmoke
+craftTime: 20
+
+research: core-ion
+
+requirements:[
+copper/16
+lead/20
+graphite/12
+silicon/20
+]
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawRegion
+      suffix: -bottom
+    }
+    {
+      type: DrawLiquidTile
+      padding: 3
+      drawLiquid: water
+    }
+    {
+      type: DrawDefault
+    }
+    {
+      type: DrawGlowRegion
+      color: ff3838cc
+    }
+  ]
+}
+ambientSound: loopHum
+ambientSoundVolume: 0.08
+category: crafting
