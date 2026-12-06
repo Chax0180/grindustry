@@ -1,0 +1,47 @@
+type: missile
+name: Huge Asteroid
+description: A huge lump of space rock. Crashes into the ground and damages structures.
+alwaysUnlocked: true
+hidden: false
+template: MissileUnitType
+flying: true
+physics: false
+speed: 0.75
+knockbackMultiplier: 0
+missileAccelTime: 0
+engineSize: -1
+useUnitCap: false
+lifetime: 960
+rotateSpeed: 0
+omniMovement: false
+bounded: false
+
+hitSize: 32
+trailLength: 0
+health: 3600
+drawCell: false
+outlines: false
+range: 4  
+weapons: [
+  {
+    reload: 1
+    shake: 0
+    shootOnDeath: true
+    mirror: true
+    shootCone: 360
+    shake: 3
+    bullet: {
+      type: basicBulletType
+      lifetime: 1
+      fragBullets: 1
+      fragOnAbsorb: false
+      fragBullet:{
+      type: ExplosionBulletType
+      splashDamage: 3600
+      splashDamageRadius: 64
+    }
+  }
+}
+]
+loopsound: none
+moveSound: none
