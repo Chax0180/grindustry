@@ -44,18 +44,3 @@ weapons: [
 ]
 loopsound: none
 moveSound: none
-
-parts:[
-{
-type: RegionPart
-suffix: -top
-mirror: false
-moves:[
-{
-type: time
-speed: 0.02
-rotation: 360
-}
-]
-}
-]
