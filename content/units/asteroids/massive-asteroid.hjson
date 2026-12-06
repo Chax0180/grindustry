@@ -43,7 +43,7 @@ weapons: [
 }
 ]
 deathSound: rockBreak
-deathEffect: {
+deathExplosionEffect: {
     type: ParticleEffect
     particles: 80
     lifetime: 120
