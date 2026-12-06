@@ -38,6 +38,7 @@ atmosphereRadOut: 0.2
 startSector: 0
 sectorSize: 1
 sectorSeed: 14513
+sectors: 12
 parent: serpulo
 solarSystem: sun
 drawOrbit: true
@@ -48,5 +49,5 @@ minZoom: 1.86
 maxZoom: 6
 
 prebuildBase: false
-defaultCore: core-nucleus
+defaultCore: core-ion
 launchCandidates: []
