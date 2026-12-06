@@ -1,0 +1,8 @@
+type: Floor
+name: Dense Ice
+itemDrop: item-ice
+playerUnmineable: true
+attributes: {
+item-ice: 4
+}
+variants: 3
