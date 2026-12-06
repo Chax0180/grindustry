@@ -9,3 +9,4 @@ variants: 3
 
 description: Floors for areas rich with lead.
 drawEdgeOut: false
+blendGroup: galena
