@@ -1,6 +1,6 @@
 type: Floor
 name: Galena
-itemDrop: galena
+itemDrop: item-galena
 playerUnmineable: true
 attributes: {
 item-galena: 0.6
