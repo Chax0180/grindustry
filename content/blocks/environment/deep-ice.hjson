@@ -1,0 +1,8 @@
+type: Floor
+name: Deep Ice
+itemDrop: item-ice
+playerUnmineable: true
+attributes: {
+item-ice: 2
+}
+variants: 3
