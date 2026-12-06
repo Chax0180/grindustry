@@ -42,5 +42,6 @@ weapons: [
 }
 ]
 deathSound: rockBreak
+deathEffect: smokeCloud
 loopsound: none
 moveSound: none
