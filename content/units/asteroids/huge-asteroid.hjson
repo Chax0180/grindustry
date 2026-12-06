@@ -26,7 +26,6 @@ weapons: [
   {
     reload: 1
     shake: 0
-    shootOnDeath: true
     mirror: true
     shootCone: 360
     shake: 3
