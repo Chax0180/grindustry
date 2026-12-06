@@ -51,5 +51,6 @@ abilities:[
 type: SpawnDeathAbility
 amount: 3
 unit: large-asteroid
+faceOutwards: false
 }
 ]
