@@ -13,7 +13,6 @@ armor: 12
 isFirstTier: true
 size: 5
 squareSprite: false
-research: core-nucleus
 unitType: gamma
 health: 12000
 itemCapacity: 16000
@@ -25,4 +24,5 @@ research: {
   root: true
   name: Venello
   requiresUnlock: true
+  parent: core-nucleus
 }
