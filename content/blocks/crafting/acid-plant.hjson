@@ -1,0 +1,73 @@
+type: MultiCrafter
+  
+name: Acid Plant
+description: Utilizes boiling acid to break down certain stones into useful metals.
+size: 3
+health: 620
+itemCapacity: 20
+liquidcapacity: 100
+requirements:[
+copper/80
+lead/120
+graphite/60
+]
+category: crafting
+
+# The library specific variables
+jsonRecipes: [
+    {
+        name: Galena Dissolution
+        input: {
+            items: [galena/5]
+            liquids: [carbonic-acid/0.1]
+            power: 2
+        }
+        output: {
+            items: [lead/3]
+        }
+        craftTime: 180
+        research: galena
+    }
+    {
+        name: Rutile Dissolution
+        input: {
+            items: [rutile/5]
+            liquids: [sulfuric-acid/0.1]
+            power: 2
+        }
+        output: {
+            items: [titanium/3]
+        }
+        craftTime: 240
+        research: rutile
+    }
+]
+
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawRegion
+      suffix: -bottom
+    }
+    {
+      type: DrawLiquidTile
+      padding: 2
+      drawLiquid: carbonic-acid
+    }
+    {
+      type: DrawLiquidTile
+      padding: 2
+      drawLiquid: sulfuric-acid
+    }
+    {
+      type: DrawDefault
+    }
+    {
+      type: DrawGlowRegion
+      color: ff3838cc
+    }
+  ]
+}
+ambientSound: loopCultivator
+ambientSoundVolume: 0.8
