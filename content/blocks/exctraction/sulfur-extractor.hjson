@@ -21,9 +21,9 @@ consumes: {
   power: 6
   }
 
-outputs:[
-liquid: smelly-sulfur/1
-]
+outputs:{
+  liquid: smelly-sulfur/1
+  }
 
 liquidCapacity: 100
 category: production
