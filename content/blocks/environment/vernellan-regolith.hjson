@@ -1,4 +1,11 @@
+type: Floor
+name: Vernellan Regolith
+itemDrop: item-galena
+playerUnmineable: true
 attributes: {
 water: -0.5
 sulfur: 1
 }
+variants: 3
+
+description: Floors for areas rich with lead and sulfur.
