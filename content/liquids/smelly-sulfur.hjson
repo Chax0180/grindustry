@@ -1,5 +1,5 @@
 name: Sulfur Gas
-description: A foul-smelling gas. Must be condensed into a solid to be used.
+description: A foul-smelling gas. Can be condensed into a solid or used as a gas.
 gas: true
 heatCapacity: -1
 color: ced78a
