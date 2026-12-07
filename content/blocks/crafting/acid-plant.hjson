@@ -1,7 +1,7 @@
 type: MultiCrafter
   
 name: Acid Plant
-description: Utilizes boiling acid to break down certain stones into useful metals.
+description: Handles acid-related recipes. Can produces acids or utilize them to break down rocks into useful metals.
 size: 3
 health: 620
 itemCapacity: 20
@@ -40,6 +40,32 @@ jsonRecipes: [
         }
         craftTime: 240
         research: rutile
+    }
+    {
+        name: Carbonic Acid Production
+        input: {
+            items: [graphite/2]
+            liquids: [water/0.2]
+            power: 1
+        }
+        output: {
+            items: [carbonic-acid/0.3]
+        }
+        craftTime: 120
+        research: graphite
+    }
+    {
+        name: Sulfuric Acid Production
+        input: {
+            items: [sulfur/1]
+            liquids: [water/0.5]
+            power: 2
+        }
+        output: {
+            items: [carbonic-acid/0.3]
+        }
+        craftTime: 120
+        research: graphite
     }
 ]
 
