@@ -1,0 +1,5 @@
+type: Floor
+name: Quartz
+variants: 3
+
+description: Floors for Rutile deposits.
