@@ -1,4 +1,4 @@
-type: solidPump
+type: AttributeCrafter
 
 name: Sulfur Extractor
 
@@ -21,11 +21,11 @@ consumes: {
   power: 6
   }
 
-result: smelly-sulfur
-pumpAmount: 1
-rotateSpeed: 1
+outputs:[
+liquid: smelly-sulfur/1
+]
 
-liquidCapacity: 80
+liquidCapacity: 100
 category: production
 research: ice-melter
 baseEfficiency: 0
