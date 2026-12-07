@@ -8,8 +8,6 @@ attribute: sulfur
 health: 1420
 size: 4
 
-hasPower: true
-
 requirements: [
   copper/150
   lead/90
@@ -21,9 +19,7 @@ consumes: {
   power: 6
   }
 
-outputs:{
-  liquid: smelly-sulfur/1
-  }
+outputLiquid: smelly-sulfur/1
 
 liquidCapacity: 100
 category: production
