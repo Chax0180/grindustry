@@ -3,3 +3,4 @@ type: SteamVent
 blendGroup: galena
 parent: galena
 effect: none
+variants: 5
