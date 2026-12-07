@@ -28,6 +28,7 @@ rotateSpeed: 1
 liquidCapacity: 80
 category: production
 research: ice-melter
+baseEfficiency: 0
 
 ambientSound: loopMachine2
 ambientSoundVolume: 0.25
