@@ -1,0 +1,6 @@
+type: liquid
+name: Sulfuric Acid
+description: A stronger acid. Performs better at higher temperatures.
+color: ced78a
+research: sulfur
+temperature: 1
