@@ -57,8 +57,7 @@ jsonRecipes: [
     {
         name: Sulfuric Acid Production
         input: {
-            items: [sulfur/1]
-            liquids: [water/0.5]
+            liquids: [smelly-sulfur/0.1, water/0.5]
             power: 2
         }
         output: {
