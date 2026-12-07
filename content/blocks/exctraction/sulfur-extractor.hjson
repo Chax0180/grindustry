@@ -33,3 +33,25 @@ baseEfficiency: 0
 ambientSound: loopMachine2
 ambientSoundVolume: 0.25
 squareSprite: false
+
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawRegion
+      suffix: -bottom
+    }
+    {
+      type: DrawLiquidTile
+      padding: 3
+      drawLiquid: water
+    }
+    {
+      type: DrawDefault
+    }
+    {
+      type: DrawGlowRegion
+      color: ff3838cc
+    }
+  ]
+}
