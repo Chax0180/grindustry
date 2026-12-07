@@ -1,0 +1,11 @@
+name: Sulfur Gas
+description: A foul-smelling gas. Must be condensed into a solid to be used.
+gas: true
+heatCapacity: -1
+color: ced78a
+research: {
+  parent: core-ion
+  objectives: [
+    sulfur-extractor
+  ]
+}
