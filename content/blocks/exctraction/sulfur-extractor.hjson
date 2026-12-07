@@ -44,7 +44,7 @@ drawer: {
     {
       type: DrawLiquidTile
       padding: 3
-      drawLiquid: water
+      drawLiquid: smelly-sulfur
     }
     {
       type: DrawDefault
