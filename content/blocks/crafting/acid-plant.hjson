@@ -96,3 +96,4 @@ drawer: {
 }
 ambientSound: loopCultivator
 ambientSoundVolume: 0.8
+research: ice-melter
