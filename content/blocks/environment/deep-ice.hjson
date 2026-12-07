@@ -4,6 +4,6 @@ itemDrop: item-ice
 playerUnmineable: true
 attributes: {
 item-ice: 2
-water: 1.8
+water: 0.8
 }
 variants: 3
