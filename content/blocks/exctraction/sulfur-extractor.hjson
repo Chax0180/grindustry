@@ -1,0 +1,34 @@
+type: solidPump
+
+name: Sulfur Extractor
+
+description: Heats up cooled volcanic surfaces in order to extract gasseous sulfur.
+attribute: sulfur
+
+health: 1420
+size: 4
+
+hasPower: true
+
+requirements: [
+  copper/150
+  lead/90
+  silicon/50
+  graphite/90
+]
+
+consumes: {
+  power: 6
+  }
+
+result: smelly-sulfur
+pumpAmount: 1
+rotateSpeed: 1
+
+liquidCapacity: 80
+category: production
+research: ice-melter
+
+ambientSound: loopMachine2
+ambientSoundVolume: 0.25
+squareSprite: false
