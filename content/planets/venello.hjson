@@ -50,3 +50,7 @@ maxZoom: 6
 prebuildBase: false
 defaultCore: core-ion
 launchCandidates: []
+
+itemWhitelist: [
+  copper, lead, metaglass, graphite, sand, titanium, thorium, silicon, phase-fabric, surge-alloy,
+]
