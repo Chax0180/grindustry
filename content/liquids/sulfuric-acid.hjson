@@ -2,5 +2,5 @@ type: liquid
 name: Sulfuric Acid
 description: A stronger acid. Performs better at higher temperatures.
 color: ced78a
-research: sulfur
+research: smelly-sulfur
 temperature: 1
