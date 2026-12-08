@@ -78,12 +78,26 @@ drawer: {
     {
       type: DrawLiquidTile
       padding: 2
+      drawLiquid: water
+    }
+    {
+      type: DrawRegion
+      suffix: -middle
+    }
+    {
+      type: DrawLiquidTile
+      padding: 6
       drawLiquid: carbonic-acid
     }
     {
       type: DrawLiquidTile
-      padding: 2
+      padding: 6
       drawLiquid: sulfuric-acid
+    }
+    {
+      type: DrawLiquidTile
+      padding: 2
+      drawLiquid: smelly-sulfur
     }
     {
       type: DrawDefault
