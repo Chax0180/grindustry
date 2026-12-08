@@ -102,10 +102,6 @@ drawer: {
     {
       type: DrawDefault
     }
-    {
-      type: DrawGlowRegion
-      color: ff3838cc
-    }
   ]
 }
 ambientSound: loopCultivator
