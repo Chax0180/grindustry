@@ -2,5 +2,10 @@ type: liquid
 name: Carbonic Acid
 description: A weak acid. Performs better at higher temperatures.
 color: c1c3d4
-research: graphite
+research: {
+  parent: graphite
+  objectives: [
+    acid-plant
+  ]
+}
 temperature: 1
