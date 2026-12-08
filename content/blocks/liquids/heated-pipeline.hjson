@@ -1,0 +1,15 @@
+type: Conduit
+name: Heated Pipeline
+description: Moves liquids around in the cold.
+category: liquid
+research: core-ion
+requirements: [
+  copper/2
+  lead/1
+]
+health: 200
+junctionReplacement: heated-pipe-junction
+bridgeReplacement: bridge-conduit
+underBullets: true
+liquidCapacity: 30
+botColor: 4a4b53
