@@ -1,5 +1,5 @@
 type: LiquidJunction
-name: Heated Junction
+name: Heated Pipeline Junction
 description: Used for crossing two heated pipelines while keeping their contents separate.
 solid: false
 category: liquid
